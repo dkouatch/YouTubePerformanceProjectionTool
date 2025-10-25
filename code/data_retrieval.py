@@ -8,7 +8,7 @@ from dateutil.relativedelta import relativedelta
 from googleapiclient.discovery import build
 
 # Set up the YouTube API
-API_KEY = 'AIzaSyB9HSmfjXXpNtLTbO_2ShyLEhLJjmrGExE'
+API_KEY = None  # Enter here
 youtube = build('youtube', 'v3', developerKey=API_KEY)
 
 
